@@ -19,7 +19,6 @@ export function HeroSection() {
         </h1>
 
         <div className="mt-2.5 flex items-center gap-4">
-          <div className="ping-dot" />
           <h2 className="font-orbitron text-[#ffdb70] text-lg sm:text-[20px] font-semibold tracking-[2px]">
             MERN Stack Developer
           </h2>
@@ -81,7 +80,7 @@ export function HeroSection() {
       </div>
 
       <div className="flex-shrink-0 flex items-center justify-center">
-        <div className="relative w-[200px] h-[200px] sm:w-[250px] sm:h-[250px] md:w-[300px] md:h-[300px] rounded-full overflow-hidden shadow-xl border border-[#383838]">
+        <div className="relative w-[200px] h-[200px] sm:w-[250px] sm:h-[250px] md:w-[300px] md:h-[300px] rounded-full overflow-hidden">
           <Image
             src="/assets/avatar.webp"
             alt="Abhijeet Singh Rajput"
@@ -90,7 +89,7 @@ export function HeroSection() {
             sizes="(max-width: 640px) 200px, (max-width: 768px) 250px, 300px"
             priority
             fetchPriority="high"
-            className="w-full h-full object-cover"
+            className="w-full h-full object-cover scale-[1.14]"
           />
         </div>
       </div>

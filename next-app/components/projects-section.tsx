@@ -47,7 +47,7 @@ export function ProjectsSection() {
             className="portfolio-card group flex flex-col justify-between"
           >
             <div>
-              <div className="preview h-[200px] overflow-hidden relative">
+              <div className="preview aspect-[40/21] overflow-hidden relative">
                 <Image
                   src={project.previewImage}
                   alt={project.title}
@@ -55,7 +55,7 @@ export function ProjectsSection() {
                   height={200}
                   sizes="(max-width: 640px) 380px, (max-width: 1024px) 390px, 420px"
                   quality={75}
-                  className="w-full h-full object-cover transition-transform duration-300 ease-out group-hover:scale-110"
+                  className="w-full h-full object-cover transition-transform duration-300 ease-out group-hover:scale-[1.03]"
                   loading="lazy"
                 />
               </div>

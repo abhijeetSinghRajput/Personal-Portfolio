@@ -89,12 +89,11 @@ export function GithubCalendar() {
   return (
     <div
       id="github"
-      className="portfolio-container !bg-[#1e1e1f] border border-[hsl(0,0%,22%)] text-[#e6edf3]"
+      className="portfolio-container !bg-transparent text-[#e6edf3]"
     >
       <GitHubContribution
         weeks={weeks}
         totalContributions={totalContributions}
-        gh_username="abhijeetSinghRajput"
         isLoading={isLoading}
       />
     </div>

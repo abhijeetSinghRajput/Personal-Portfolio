@@ -3,8 +3,7 @@
 import { useTheme } from "@/components/theme-provider";
 import { useEffect, useState } from "react";
 import { Button } from "./ui/button";
-import { ArrowUpRight, Loader2, RefreshCcw, Trash2 } from "lucide-react";
-import GithubIcon from "./icons/githubIcon";
+import { Loader2, RefreshCcw, Trash2 } from "lucide-react";
 
 const CELL_SIZE = 10;
 const CELL_GAP = 3;
@@ -41,7 +40,6 @@ export interface ContributionWeek {
 export interface GitHubContributionProps {
   weeks: ContributionWeek[];
   totalContributions: number;
-  gh_username?: string;
   isOwner?: boolean;
   onDisconnect?: () => Promise<void>;
   onRefresh?: () => Promise<void>;
@@ -51,7 +49,6 @@ export interface GitHubContributionProps {
 export default function GitHubContribution({
   weeks = [],
   totalContributions = 0,
-  gh_username = "abhijeetSinghRajput",
   isOwner = false,
   isLoading = false,
   onDisconnect,
@@ -126,9 +123,9 @@ export default function GitHubContribution({
   return (
     <>
       <div className="flex justify-between items-center gap-8 mb-3">
-        <p className="text-[#a3a3a3] text-xs sm:text-sm">
+        <p className="text-[#a3a3a3] text-sm sm:text-base">
           <span className="font-bold text-[#ffeea6]">
-            {totalContributions.toLocaleString()}
+            {totalContributions}
           </span>{" "}
           contributions in the last year
         </p>
@@ -164,11 +161,11 @@ export default function GitHubContribution({
         )}
       </div>
 
-      <div className="w-full">
+      <div className="w-full overflow-x-auto">
         <svg
           width="100%"
           viewBox={`0 0 ${svgWidth} ${svgHeight}`}
-          className={`block w-full h-auto select-none${
+          className={`block w-full min-w-[715px] h-auto select-none${
             isLoading ? " animate-pulse" : ""
           }`}
         >
@@ -245,23 +242,7 @@ export default function GitHubContribution({
       </div>
 
       {/* Legend */}
-      <div className="flex justify-between items-center mt-3">
-        <div>
-          <div className="flex items-center gap-2">
-            <GithubIcon className="size-4 text-[#fafafa]" />
-            {gh_username && (
-              <a
-                href={`https://github.com/${gh_username}`}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="group inline-flex items-center gap-0.5 text-[#9ba1a8] hover:text-[#fafafa] text-xs transition-colors"
-              >
-                {gh_username}
-                <ArrowUpRight className="w-3.5 h-3.5 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5 duration-200" />
-              </a>
-            )}
-          </div>
-        </div>
+      <div className="flex justify-end items-center mt-1 border-t-[6px] border-[#202020] pt-1">
         <div className="flex items-center gap-1">
           <span className="text-[#9ba1a8] text-xs mr-1">Less</span>
           {colors.map((c, i) => (

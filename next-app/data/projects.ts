@@ -15,11 +15,45 @@ export interface Project {
 
 export const projectsData: Project[] = [
   {
+    id: "srmup",
+    title: "SRMIST Delhi NCR Website",
+    description: "The Delhi NCR campus website brings together degree programmes, admissions, placements and campus news.",
+    previewImage: "/assets/project-preview/srmup-v3.webp",
+    technologies: [
+      {
+        name: "Next JS",
+        icon: "/assets/icons/next-js.svg"
+      },
+      {
+        name: "React JS",
+        icon: "/assets/icons/react.svg"
+      }
+    ],
+    demoUrl: "https://srmup.in/"
+  },
+  {
+    id: "srmup-applications",
+    title: "SRMIST Admissions Portal",
+    description: "Applicants can compare programmes, choose an entrance exam and start their application online.",
+    previewImage: "/assets/project-preview/srmup-applications-v3.webp",
+    technologies: [
+      {
+        name: "Next JS",
+        icon: "/assets/icons/next-js.svg"
+      },
+      {
+        name: "React JS",
+        icon: "/assets/icons/react.svg"
+      }
+    ],
+    demoUrl: "https://applications.srmup.in/"
+  },
+  {
     id: "pocket-agent",
     title: "Pocket Agent",
     description:
       "Control the AI coding agents on your PC from your phone. Follow Claude Code, Codex, and Cursor sessions, approve permission requests, and send the next task.",
-    previewImage: "/assets/project-preview/pocket-agent-preview.webp",
+    previewImage: "/assets/project-preview/pocket-agent-preview-v3.webp",
     technologies: [
       { name: "Next JS", icon: "/assets/icons/next-js.svg" },
       { name: "React Native", icon: "/assets/icons/react.svg" },
@@ -36,7 +70,7 @@ export const projectsData: Project[] = [
     title: "GEU ERP Redesign",
     description:
       "A modern, fast, and student-friendly redesign of the GEU Legacy Portal with optimized UI, faster navigation, and easy access to academics, attendance, results, and more — now 40% faster.",
-    previewImage: "/assets/project-preview/geu-preview.webp",
+    previewImage: "/assets/project-preview/geu-preview-v3.webp",
     technologies: [
       { name: "Next JS", icon: "/assets/icons/next-js.svg" },
       { name: "Node JS", icon: "/assets/icons/node-js.svg" },
@@ -52,7 +86,7 @@ export const projectsData: Project[] = [
     title: "Notehub",
     description:
       "A clean and collaborative note-management platform to write, organize, and share notes. Supports smart formatting, LaTeX, real-time collaboration, and a distraction-free UI.",
-    previewImage: "/assets/project-preview/notehub-preview.webp",
+    previewImage: "/assets/project-preview/notehub-preview-v3.webp",
     technologies: [
       { name: "React JS", icon: "/assets/icons/react.svg" },
       { name: "Express JS", icon: "/assets/icons/express.svg" },
@@ -71,7 +105,7 @@ export const projectsData: Project[] = [
     title: "Chess Engine",
     description:
       "A strong chess engine built with advanced algorithms capable of defeating experienced players. Features strategic move evaluation, pruning, and smart decision-making.",
-    previewImage: "/assets/project-preview/chess-preview1.webp",
+    previewImage: "/assets/project-preview/chess-preview1-v3.webp",
     technologies: [
       { name: "HTML 5", icon: "/assets/icons/html.svg" },
       { name: "CSS", icon: "/assets/icons/css.svg" },
@@ -86,7 +120,7 @@ export const projectsData: Project[] = [
     subTitle: "2.1",
     description:
       "An enhanced C++ chess engine powered by bitboards, alpha-beta pruning, and custom heuristics — delivering competitive ELO-level performance.",
-    previewImage: "/assets/project-preview/chess-preview.webp",
+    previewImage: "/assets/project-preview/chess-preview-v3.webp",
     technologies: [
       { name: "C++", icon: "/assets/icons/cpp.svg" },
     ],
@@ -97,7 +131,7 @@ export const projectsData: Project[] = [
     title: "Path Finder Visualizer",
     description:
       "An interactive visualizer that demonstrates popular pathfinding algorithms like A*, BFS, DFS, and Dijkstra in real-time for a clearer understanding of how they work.",
-    previewImage: "/assets/project-preview/pathfinder-preview.webp",
+    previewImage: "/assets/project-preview/pathfinder-preview-v3.webp",
     technologies: [
       { name: "HTML 5", icon: "/assets/icons/html.svg" },
       { name: "CSS", icon: "/assets/icons/css.svg" },
@@ -108,25 +142,11 @@ export const projectsData: Project[] = [
     demoUrl: "https://path-explorer.netlify.app",
   },
   {
-    id: "sorting-simulator",
-    title: "Sorting Simulator",
-    description:
-      "A real-time visualization tool to learn how sorting algorithms work, including Bubble, Selection, Insertion, Merge, and Quick Sort — with step-by-step animations.",
-    previewImage: "/assets/project-preview/sorting-preview.webp",
-    technologies: [
-      { name: "HTML 5", icon: "/assets/icons/html.svg" },
-      { name: "CSS", icon: "/assets/icons/css.svg" },
-      { name: "JavaScript", icon: "/assets/icons/javascript.svg" },
-    ],
-    githubUrl: "https://github.com/abhijeetSinghRajput/sorting-simulation.git",
-    demoUrl: "https://sortsimulator.netlify.app",
-  },
-  {
     id: "whisper",
     title: "Whisper",
     description:
       "A fast and secure real-time chat application with typing indicators, live messaging, authentication, and a smooth UI — built using the MERN stack.",
-    previewImage: "/assets/project-preview/whisper-preview.webp",
+    previewImage: "/assets/project-preview/whisper-preview-v3.webp",
     technologies: [
       { name: "React JS", icon: "/assets/icons/react.svg" },
       { name: "Express JS", icon: "/assets/icons/express.svg" },
@@ -144,7 +164,7 @@ export const projectsData: Project[] = [
     title: "My Portfolio",
     description:
       "A personal developer portfolio showcasing my skills, experience, and featured projects — built with a clean and modern UI for seamless navigation.",
-    previewImage: "/assets/project-preview/portfolio-preview.webp",
+    previewImage: "/assets/project-preview/portfolio-preview-v3.webp",
     technologies: [
       { name: "HTML 5", icon: "/assets/icons/html.svg" },
       { name: "CSS", icon: "/assets/icons/css.svg" },
@@ -158,7 +178,7 @@ export const projectsData: Project[] = [
     title: "Num Pie",
     description:
       "A smart scientific equation solver that evaluates complex expressions instantly with an intuitive UI and efficient calculation engine.",
-    previewImage: "/assets/project-preview/numpie-preview.webp",
+    previewImage: "/assets/project-preview/numpie-preview-v3.webp",
     technologies: [
       { name: "HTML 5", icon: "/assets/icons/html.svg" },
       { name: "CSS", icon: "/assets/icons/css.svg" },
@@ -166,33 +186,5 @@ export const projectsData: Project[] = [
     ],
     githubUrl: "https://github.com/abhijeetSinghRajput/Num-Pie.git",
     demoUrl: "https://numpie.netlify.app/",
-  },
-  {
-    id: "typing-guru",
-    title: "TypingGuru",
-    description:
-      "A typing speed trainer designed to improve accuracy and WPM with engaging practice sessions, performance analytics, and responsive design.",
-    previewImage: "/assets/project-preview/typingGuru-preview.webp",
-    technologies: [
-      { name: "HTML 5", icon: "/assets/icons/html.svg" },
-      { name: "CSS", icon: "/assets/icons/css.svg" },
-      { name: "JavaScript", icon: "/assets/icons/javascript.svg" },
-    ],
-    githubUrl: "https://github.com/abhijeetSinghRajput/TypingGuru",
-    demoUrl: "https://fingersfast.netlify.app/",
-  },
-  {
-    id: "snake-game",
-    title: "Snake Game",
-    description:
-      "A fun, nostalgic version of the classic Snake Game with smooth controls, colorful UI, and score tracking for an enjoyable gaming experience.",
-    previewImage: "/assets/project-preview/snake-preview.webp",
-    technologies: [
-      { name: "HTML 5", icon: "/assets/icons/html.svg" },
-      { name: "CSS", icon: "/assets/icons/css.svg" },
-      { name: "JavaScript", icon: "/assets/icons/javascript.svg" },
-    ],
-    githubUrl: "https://github.com/abhijeetSinghRajput/snake-game.git",
-    demoUrl: "https://2dsnake.netlify.app",
   },
 ];

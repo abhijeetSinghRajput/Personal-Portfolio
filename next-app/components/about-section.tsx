@@ -123,7 +123,7 @@ export function AboutSection() {
         >
           <div
             ref={avatarRef}
-            className="avatar w-[174px] h-[174px] overflow-hidden rounded-full relative flex-shrink-0 pointer-events-none shadow-lg border border-[#383838]"
+            className="avatar w-[174px] h-[174px] overflow-hidden rounded-full relative flex-shrink-0 pointer-events-none"
           >
             <Image
               src="/assets/avatar.webp"
@@ -131,7 +131,7 @@ export function AboutSection() {
               width={174}
               height={174}
               sizes="174px"
-              className="w-full h-full object-cover"
+              className="w-full h-full object-cover scale-[1.14]"
               priority
             />
           </div>
