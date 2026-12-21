@@ -49,27 +49,33 @@ I am actively seeking **full-time opportunities** as a **Software Developer, Ful
 
 ## 🚀 Featured Projects
 
-### **1. GEU ERP Redesign**
+### **1. Pocket Agent**
+A remote command center for AI coding agents (Claude Code, Codex, Cursor, Copilot and more) running on your own PC, controlled from your phone.
+- **Tech:** Next.js, React Native (Expo), Node.js, Fastify, TypeScript, PostgreSQL, Redis, Tailwind CSS, Shadcn UI.
+- **Key Features:** Live session tracking, remote permission approvals, push notifications, npm-installable PC agent.
+- **Links:** [Live](https://pocket-agent-coral.vercel.app) · [Code](https://github.com/abhijeetSinghRajput/pocket-agent)
+
+### **2. GEU ERP Redesign**
 A complete modern redesign of the legacy university portal, focusing on a **40% faster** and more intuitive user experience for students to access academics, attendance, and results.
 - **Tech:** Next.js, Node.js, TypeScript, Tailwind CSS, Shadcn UI.
 - **Key Features:** Optimized UI/UX, faster navigation, responsive design.
 
-### **2. Notehub - Collaborative Note-Taking Platform**
+### **3. Notehub - Collaborative Note-Taking Platform**
 A feature-rich, collaborative note-management platform supporting real-time editing, LaTeX for mathematical notation, and a distraction-free writing environment.
 - **Tech:** React.js, Node.js, Express.js, MongoDB, Socket.io, Tailwind CSS.
 - **Key Features:** Real-time collaboration, smart text formatting, LaTeX support, user authentication.
 
-### **3. Chess Engine (C++ & JavaScript)**
+### **4. Chess Engine (C++ & JavaScript)**
 Developed a high-performance chess engine using advanced algorithms like **alpha-beta pruning** and bitboard representations to compete at an advanced ELO level.
 - **Tech:** C++, JavaScript, HTML5, CSS3.
 - **Key Features:** Strategic move evaluation, efficient search tree pruning, interactive UI.
 
-### **4. Path Finder Visualizer**
+### **5. Path Finder Visualizer**
 An interactive tool that visually demonstrates how pathfinding algorithms like **A*, Dijkstra, BFS, and DFS** operate in real-time.
 - **Tech:** HTML5, CSS3, JavaScript.
 - **Key Features:** Real-time visualization, customizable grids, algorithm comparison.
 
-### **5. Sorting Simulator**
+### **6. Sorting Simulator**
 A real-time visualization tool to learn how sorting algorithms work, including Bubble, Selection, Insertion, Merge, and Quick Sort — with step-by-step animations.
 - **Tech:** HTML5, CSS3, JavaScript.
 - **Key Features:** Step-by-step animations, multiple algorithm support, interactive controls.

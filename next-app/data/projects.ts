@@ -15,6 +15,23 @@ export interface Project {
 
 export const projectsData: Project[] = [
   {
+    id: "pocket-agent",
+    title: "Pocket Agent",
+    description:
+      "Control the AI coding agents on your PC from your phone. Follow Claude Code, Codex, and Cursor sessions, approve permission requests, and send the next task.",
+    previewImage: "/assets/project-preview/pocket-agent-preview.webp",
+    technologies: [
+      { name: "Next JS", icon: "/assets/icons/next-js.svg" },
+      { name: "React Native", icon: "/assets/icons/react.svg" },
+      { name: "Node JS", icon: "/assets/icons/node-js.svg" },
+      { name: "Typescript", icon: "/assets/icons/typescript.svg" },
+      { name: "Tailwind CSS", icon: "/assets/icons/tailwind.svg" },
+      { name: "Shadcn UI", icon: "/assets/icons/shadcn.svg" },
+    ],
+    githubUrl: "https://github.com/abhijeetSinghRajput/pocket-agent",
+    demoUrl: "https://pocket-agent-coral.vercel.app",
+  },
+  {
     id: "geu-erp",
     title: "GEU ERP Redesign",
     description:
