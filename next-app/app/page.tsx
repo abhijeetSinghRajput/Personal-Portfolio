@@ -2,6 +2,7 @@ import { Navbar } from "@/components/navbar";
 import { HeroSection } from "@/components/hero-section";
 import { GithubCalendar } from "@/components/github-calendar";
 import { AboutSection } from "@/components/about-section";
+import { ExperienceSection } from "@/components/experience-section";
 import { ProjectsSection } from "@/components/projects-section";
 import { EducationSection } from "@/components/education-section";
 import { DsaSkillsSection } from "@/components/dsa-skills-section";
@@ -15,6 +16,7 @@ export default function Home() {
         <HeroSection />
         <GithubCalendar />
         <AboutSection />
+        <ExperienceSection />
         <ProjectsSection />
         <EducationSection />
         <DsaSkillsSection />

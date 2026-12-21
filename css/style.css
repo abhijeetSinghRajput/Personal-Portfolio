@@ -377,6 +377,7 @@ section > h2 {
   gap: 8px;
 }
 
+#experience li strong,
 #education li strong {
   font-weight: bold;
 }
